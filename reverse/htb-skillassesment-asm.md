@@ -2,6 +2,7 @@
 platform: hack the box
 category: reverse
 difficulty: easy
+perceived-difficulty: easy
 date: 2026-11-16
 ---
 # Task 1 - Skill assessment Assembly module

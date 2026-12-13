@@ -2,6 +2,7 @@
 platform: htb
 category: pwn
 difficulty: very easy
+perceived-difficulty: easy-medium
 date: 2026-11-15
 ---
 # Assembly training exercise 

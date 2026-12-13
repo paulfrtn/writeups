@@ -2,8 +2,8 @@
 platform:
 category:
 difficulty:
+perceived-difficulty: 
 date:
-tags: []
 ---
 # [Challenge name]
 
